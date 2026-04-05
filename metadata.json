@@ -1,0 +1,5 @@
+{
+  "name": "AutoGnomo",
+  "description": "Supermercado inteligente con logística rural integrada. Gestión de pedidos, repartidores, compradores, tarifas dinámicas y recibos PDF.",
+  "requestFramePermissions": ["geolocation"]
+}
